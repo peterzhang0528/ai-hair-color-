@@ -1,0 +1,5 @@
+{
+  "name": "AI Hair Color Changer",
+  "description": "Upload a character image, choose a preset hair color, and let AI magically change the character's hair color to your selected shade.",
+  "requestFramePermissions": []
+}
